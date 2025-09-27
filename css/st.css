@@ -1,0 +1,797 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Fonts */
+.playwrite-mx-guides-regular {
+    font-family: "Playwrite MX Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.roboto-mono- {
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.google-sans-code- {
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.ubuntu-light {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.ubuntu-regular {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.ubuntu-medium {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.ubuntu-bold {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.ubuntu-light-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.ubuntu-regular-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.ubuntu-medium-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.ubuntu-bold-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* sections colors */
+div.sec1,
+div.sec3,
+div.sec5,
+div.sec1 {
+    width: 100%;
+    background-color: white;
+}
+
+div.sec2,
+div.sec4,
+div.sec6 {
+    width: 100%;
+    background-color: #EEEEEE;
+}
+
+/* Nav bar */
+div.navbar {
+    width: 60%;
+    margin: auto;
+
+}
+
+div.navbar div.navlogo {
+    float: left;
+
+}
+
+div.navlogo span {
+    font-size: xx-large;
+    font-family: "Playwrite MX Guides", cursive;
+    color: #FB2576;
+}
+
+div.navbar div.navlinks {
+    float: right;
+    margin-top: 12px;
+}
+
+div.clr {
+    clear: both;
+}
+
+div.navlinks ul li a {
+    text-decoration: none;
+    font-size: medium;
+    font-weight: bold;
+    font-family: "Ubuntu", sans-serif;
+    color: white;
+    transition-property: color, font-weight;
+    transition-duration: 1s;
+    /* transition-delay: 0s,10s; */
+    /* transition-timing-function: linear; */
+
+}
+
+div.navlinks ul li a:hover {
+    font-weight: lighter;
+    color: #FB2576;
+}
+
+div.navlinks ul li,
+div.container4 li,
+div.container2 div.image-container2 div.conimg div.portimg div.layer1 div.iconslist li {
+    display: inline-block;
+    margin: 10px;
+}
+
+/* container1 */
+div.container1 {
+    background-image: url(../images/hero\ img.jpg);
+    text-align: center;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+div.layer-m {
+    background-color: rgba(0, 0, 0, 0.726);
+    overflow: auto;
+    height: 100%;
+
+}
+
+div.content-container1 {
+    margin-top: 300px;
+}
+
+div.content-container1 p {
+    margin: 1%;
+    font-family: "Google Sans Code", monospace;
+    /*****************/
+    font-weight: bolder;
+    font-size: larger;
+}
+
+div.content-container1 h1 {
+    margin: 1%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 3em;
+    color: #FB2576;
+}
+
+div.animations span {
+    
+    display: inline-block;
+    position: relative;
+    text-align: left;
+
+/* 
+    overflow: hidden;
+    
+    white-space: nowrap;
+   
+    border-right: 0.15em solid black;
+    
+    animation:
+        typewriter 4s steps(40, end),
+       
+        blink-cursor 0.75s step-end infinite; */
+
+
+}
+/* 
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink-cursor {
+
+    from,
+    to {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: black;
+    }
+} */
+
+
+/* container2 */
+div.container2 {
+    width: 80%;
+    height: fit-content;
+    margin: auto;
+    padding: 5%;
+
+}
+
+div.image-container2 {
+    width: 45%;
+    /*display: inline-block;*/
+    float: left;
+
+
+}
+
+div.conimg {
+    float: right;
+    border: 10px solid #FB2576;
+    border-radius: 15px;
+}
+
+div.portimg {
+    border-radius: 15px;
+    position: relative;
+    top: 30px;
+    left: 30px;
+    /* transition: all 1s ease-in-out; */
+}
+
+div.portimg img {
+    border-radius: 10px;
+    display: block;
+}
+
+div.portimg div.layer1 {
+    width: 100%;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.589);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.5s linear;
+    position: absolute;
+    top: 100%;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    color: #ff305b;
+    font-size: 30px;
+}
+
+/* div.portimg:hover div.layer{
+    visibility: visible;
+} */
+div.portimg:hover div.layer1 {
+    top: 0;
+    visibility: visible;
+    opacity: 1;
+}
+
+div.container2 div.image-container2 div.conimg div.portimg div.layer1 div.iconslist {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 1px;
+    right: 1px;
+    font-size: large;
+}
+
+div.layer1 div.iconslist i {
+    color: white;
+    transition: all 0.5s ease-in;
+}
+
+div.layer1 div.iconslist i:hover {
+    color: #FB2576;
+}
+
+div.content-container2 {
+    width: 50%;
+    /*display: inline-block;*/
+    float: right;
+    color: gray;
+    font-family: "Roboto Mono", monospace;
+    font-size: 17px;
+    font-weight: lighter;
+}
+
+div.content-container2 div.content1 {
+    border-bottom: 1px dashed slategray;
+    padding-bottom: 5%;
+
+
+}
+
+div.content-container2 div.content1 span {
+    color: #FB2576;
+    margin-right: 8px;
+}
+
+div.content-container2 div.content1 h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    font-weight: bold;
+    color: black;
+    padding-bottom: 5%;
+}
+
+/*div.content2 div.buttons
+{
+    color: white;
+}*/
+div.content2 div.buttons button,
+div.container8 div.cont-form button {
+    padding-block: 10px;
+
+    border-radius: 5px;
+    background-color: #FB2576;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: 100;
+    color: white;
+}
+
+div.content2 div.buttons button.b-download {
+    padding-inline: 20px;
+    margin-right: 10px;
+}
+
+div.content2 div.buttons button.b-hire {
+    padding-inline: 20px;
+}
+
+div.content2 ul {
+    display: inline-block;
+    list-style: none;
+    font-family: "Roboto Mono", monospace;
+}
+
+ul.list2 {
+    margin-left: 10%;
+}
+
+div.content2 ul li {
+    margin-block: 20px;
+
+}
+
+div.content2 ul span {
+    font-weight: bold;
+    color: black;
+}
+
+/* container3 */
+div.container3,
+div.container4,
+div.container5,
+div.container6,
+div.container7 {
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    padding: 5%;
+}
+
+/* h2 all tittles */
+
+h2 {
+    width: fit-content;
+    padding-top: 2%;
+    margin-inline: auto;
+    margin-bottom: 2%;
+    font-family: "Ubuntu", sans-serif;
+    font-size: xx-large;
+    font-weight: bold;
+    border-bottom: 2px solid #FB2576;
+}
+
+div.container3 div.card,
+div.container5 div.card {
+    width: 25%;
+    padding-block: 3%;
+    padding-inline: 2%;
+    float: left;
+    overflow: auto;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-weight: 100;
+    color: black;
+
+    transition: all 1s linear;
+}
+
+div.container3 div.card:hover {
+    background-color: white;
+    border-radius: 5px;
+}
+
+div.container3 div.card div.flexicon {
+    width: 50px;
+    height: 50px;
+    position: relative;
+    margin: auto;
+}
+
+div.container3 div.card i {
+    color: #FB2576;
+    font-size: x-large;
+    margin: 10px;
+    position: absolute;
+    left: 1px;
+    right: 1px;
+    transition: all 0s linear;
+}
+
+div.container3 div.card:hover i {
+    font-size: xx-large;
+}
+
+div.container3 div.card h3,
+div.container3 div.card p {
+    margin-block: 20px;
+    padding: 5px;
+}
+
+
+
+/* container4 */
+div.container4 ul {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 2px;
+
+}
+
+div.container4 ul a {
+    text-decoration: none;
+}
+
+div.imgs-portfolio {
+    padding-top: 15px;
+}
+
+div.imgs-portfolio div.im {
+    width: 30%;
+    display: inline-block;
+    /*float: left;*/
+    /*padding: 2%;*/
+    margin: 15px;
+    /*overflow: hidden;*/
+    position: relative;
+
+    /* transition-property: all;
+    transition-duration: 3s;
+    transition-delay: 2s;     
+    transition-timing-function: ease-in; */
+
+
+
+}
+
+div.imgs-portfolio div.im img {
+    width: 100%;
+    display: block;
+    /*height: fit-content;*/
+
+
+}
+
+div.imgs-portfolio div.im div.layer
+
+/*, div.container2 div.image-container2 div.conimg div.portimg div.layer*/
+/* div.layer */
+    {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.514);
+    visibility: hidden;
+    opacity: 0;
+
+
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+
+    color: #ff305b;
+    font-size: 30px;
+
+    transition: all 0.5s ease-in;
+
+}
+
+div.imgs-portfolio div.im div.layer i {
+    position: absolute;
+    bottom: 1%;
+    right: 1%;
+}
+
+div.imgs-portfolio div.im:hover div.layer {
+
+    visibility: visible;
+    opacity: 1;
+}
+
+/* container5 */
+div.container5 div.card i {
+    font-size: xx-large;
+    color: #FB2576;
+    margin: 15px;
+}
+
+div.container5 div.card h5 {
+    font-size: x-large;
+    font-family: "Roboto Mono", monospace;
+    font-weight: bold;
+    margin: 5px;
+}
+
+div.container5 div.card p {
+    font-size: medium;
+    font-family: "Roboto Mono", monospace;
+    font-weight: bold;
+    margin: 5px;
+    color: darkgray;
+}
+
+/* div.container6 */
+div.container6 {
+    text-align: left;
+}
+
+div.container6 div.card {
+    background-color: #EEEEEE;
+    width: 60%;
+    border-radius: 10px;
+    margin: auto;
+    /* padding: 5%; */
+    /* border: #FB2576;
+    border-width: 100px;
+    border-color:#FB2576 transparent transparent #FB2576; */
+    position: relative;
+}
+
+div.container6 div.card div.tri-border {
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    /* top: 0px;
+    bottom: 50%;
+    left: 0px; */
+    border-top-left-radius: 10px;
+    border-top: 90px solid #FB2576;
+    border-left: 90px solid #FB2576;
+
+    border-right: 90px solid transparent;
+    border-bottom: 90px solid transparent;
+}
+
+div.container6 div.card div.img {
+    width: 15%;
+    float: left;
+
+    overflow: hidden;
+
+    position: absolute;
+    top: 50px;
+    /* bottom: 0px; */
+    left: 5%;
+
+}
+
+div.container6 div.content {
+    width: 70%;
+    float: left;
+    margin-left: 20%;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: medium;
+    color: darkgrey;
+
+    padding: 5%;
+}
+
+div.container6 div.card div.img img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+div.container6 div.content h3 {
+    font-size: x-large;
+    color: black;
+}
+
+div.container6 div.content a {
+    text-decoration: none;
+    color: rgb(197, 197, 197);
+    font-size: medium;
+}
+
+div.container6 div.content div.starsicon i {
+    color: gold;
+    margin-top: 15px;
+    font-size: medium;
+}
+
+/* container 7 */
+
+div.blogs {
+    width: 100%;
+    /*aspect-ratio: 3 / 2;*/
+}
+
+div.blogs div.card {
+    background-color: white;
+    aspect-ratio: 3/2;
+    display: inline-block;
+    width: 30%;
+
+    margin: 15px;
+}
+
+div.blogs div.card div.image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+}
+
+div.blogs div.card div.content0 {
+    text-align: left;
+    padding: 10px;
+    font-family: "Roboto Mono", monospace;
+    color: darkgray;
+}
+
+div.blogs div.card div.content0 a {
+    text-decoration: none;
+    color: black;
+    transition: all 0.5s ease-in;
+}
+
+div.blogs div.card div.content0 h4 {
+    margin-block: 10px;
+    font-family: "Ubuntu", sans-serif;
+    font-size: larger;
+}
+
+div.blogs div.card div.content0 a:hover {
+    color: #FB2576;
+}
+
+div.blogs div.image img {
+    width: 100%;
+    height: 100%;
+}
+
+div.blogs div.image iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* container8 */
+div.container8 {
+    margin-block: 100px;
+}
+
+div.container8 h2 {
+    text-align: center;
+}
+
+div.container8 div.cont-form {
+    width: 50%;
+    margin: auto;
+}
+
+div.container8 div.cont-form div.f-name {
+    width: 48%;
+    float: left;
+}
+
+div.container8 div.cont-form div.e-mail {
+    width: 48%;
+    float: right;
+}
+
+div.container8 div.cont-form div.f-name,
+div.container8 div.cont-form div.e-mail,
+div.container8 div.cont-form div.subject,
+div.container8 div.cont-form div.text-me {
+    margin-block: 25px;
+
+}
+
+div.container8 div.cont-form div.subject {
+    display: inline;
+    /*margin collaps soln*/
+}
+
+#user-name,
+#e-mail,
+#sub-,
+#txt-me {
+    width: 100%;
+    height: 50px;
+    padding-left: 5px;
+    border-radius: 5px;
+    color: lightgray;
+    font-size: large;
+
+}
+
+#txt-me {
+    height: 100px;
+    resize: both;
+    /*defult value*/
+    /*resize: horizontal;
+    resize: vertical;
+    resize: none;*/
+}
+
+div.container8 div.cont-form button {
+    width: 20%;
+    padding: 15px;
+    font-size: large;
+}
+
+/* container9 */
+div.container9 {
+    background-color: rgb(43, 43, 43);
+    text-align: center;
+    padding-block: 60px;
+    color: white;
+    font-family: "Ubuntu", sans-serif;
+}
+
+div.container9 div.icon-list,
+div.container9 div.copyrights {
+    width: 50%;
+    margin: auto;
+}
+
+div.container9 div.icon-list ul {
+    margin-block: 10px;
+    color: white;
+    font-size: large;
+}
+
+div.container9 div.icon-list li {
+    display: inline-block;
+    margin: 5px;
+}
+
+div.container9 div.icon-list li i {
+    color: white;
+    font-size: large;
+    transition: all 1s ease-in-out;
+}
+
+div.container9 div.icon-list li i:hover {
+    color: #FB2576;
+}
+
+div.container9 div.copyrights a {
+    text-decoration: none;
+    color: #FB2576;
+    font-weight: 100;
+    transition: all 1s ease-in-out;
+}
+
+div.container9 div.copyrights a:hover {
+    text-decoration: underline;
+}
